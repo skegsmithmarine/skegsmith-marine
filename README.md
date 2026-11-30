@@ -91,3 +91,26 @@ Each detail page provides a seller-supplied description, a specification table, 
 The homepage cards and all four internal product pages use the photographs supplied in the `real images.zip` upload. The images are stored locally in `assets/images/products/`, so the site no longer depends on third-party image hosts for inventory photos. The supplied image files are preserved as JPEGs and displayed with responsive sizing; listing detail pages use `object-fit: contain` so the full supplied photo remains visible.
 
 The Yamaha 150 image file supplied was named `2023 Yamaha F150XB.jpg`, while the corresponding website listing is titled `2023 Yamaha F150LC`. Confirm the suffix/model designation is correct for this particular listing before publishing.
+
+
+## SEO, local search and AI discovery updates
+
+The site includes page-specific titles and descriptions, canonical URLs, social metadata, structured business information, a sitemap, `robots.txt` and `llms.txt`. The main search phrases are used in natural page copy and metadata:
+
+- Skegsmith Outboard
+- Skegsmith Missouri
+- Skegsmith Marine
+
+The official business name remains **Skegsmith Marine**. The other two phrases are treated as search terms, not separate business names.
+
+The Contact Us page now includes the supplied Google Maps embed. The same map-pin coordinates are included as `GeoCoordinates` in the business structured data. A street address, opening hours and service radius have not been added because they were not supplied as verified details.
+
+## After publishing these changes
+
+1. Confirm the custom domain and HTTPS work.
+2. Open `https://skegsmithmarine.com/contact.html` and check that the Google Map loads on desktop and mobile.
+3. Open `https://skegsmithmarine.com/robots.txt`, `/sitemap.xml` and `/llms.txt`.
+4. In Google Search Console, inspect the homepage and Contact Us URL, then submit or resubmit `/sitemap.xml`.
+5. In Google Business Profile, verify that the business name, map pin, phone number, website URL and primary category match the real-world listing. Keep the business name as its genuine public-facing name; do not add keywords to the GBP name unless they are part of the actual business name.
+
+An embedded map can help visitors confirm the location and can reinforce location context, but it does not by itself guarantee improved Google rankings. Local visibility also depends on a complete and verified Business Profile, relevance, distance, prominence, accurate business details and genuine customer reviews.

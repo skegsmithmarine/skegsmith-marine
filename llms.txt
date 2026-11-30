@@ -1,38 +1,53 @@
 # Skegsmith Marine
 
-> Skegsmith Marine is a marine parts and outboard service business based in Missouri, United States. The business helps boat owners find marine parts and offers repair, maintenance and servicing for outboard engines.
+> Skegsmith Marine is a marine parts and outboard service business in Missouri, United States. People may search for the business using the phrases “Skegsmith Outboard”, “Skegsmith Missouri” or “Skegsmith Marine”. The official business name used on this website is Skegsmith Marine.
 
-## Business information
+## Official business identity
 - Business name: Skegsmith Marine
-- Service area: Missouri, United States
-- Phone: +1 (816) 484-3808
-- Email: info@skegsmithmarine.com
 - Website: https://skegsmithmarine.com/
+- Location description: Missouri, United States
+- Telephone: +1 (816) 484-3808
+- Email: info@skegsmithmarine.com
+- Google Maps listing/embed: https://www.google.com/maps?q=37.3310528759513,-92.92577902258903
+- Map pin coordinates supplied for the website: latitude 37.3310528759513, longitude -92.92577902258903
 
-## Products
-- Outboard engines
-- Marine propellers
-- Marine steering systems
-- Other marine parts
+## Search phrases and entity matching
+- Skegsmith Marine: official business name.
+- Skegsmith Outboard: relevant search phrase for the business's outboard engine products and services.
+- Skegsmith Missouri: relevant location-based search phrase for Skegsmith Marine in Missouri.
+- These phrases refer to the same business in the context of this website; they are search phrases, not separate business names or branches.
+
+## Products and parts
+- Outboard engines and outboard engine sales.
+- Marine propellers.
+- Marine steering systems.
+- Other marine parts; contact the business to discuss a specific requirement.
 
 ## Services
-- Outboard engine repair
-- Outboard engine maintenance
-- Outboard engine servicing
-- Customer assistance with selecting suitable marine parts
-
-## Main pages
-- [Home](https://skegsmithmarine.com/): Business overview, products and services.
-- [About Us](https://skegsmithmarine.com/about.html): Business approach and customer service commitment.
-- [Contact Us](https://skegsmithmarine.com/contact.html): Phone, email and enquiry form.
-
+- Outboard engine sales.
+- Outboard engine maintenance.
+- Outboard engine servicing.
+- Customer assistance with selecting suitable marine parts for a boat.
 
 ## Featured outboard listings
-Each featured engine or engine package has an individual detail page on the Skegsmith Marine website. Detail pages include a narrative description and a specification table. Technical details and condition statements are reported from information supplied by John's Hot Props & Outboards; they are not represented as an independent inspection by Skegsmith Marine. Prices and availability can change and should be confirmed before purchase. The homepage and individual inventory pages display locally stored photographs supplied for the four listed engines. Contact Skegsmith Marine to confirm that a photograph matches the exact unit and to request any additional current images.
+Each featured engine or engine package has an individual detail page. Listing details and condition information are supplied by the listing source and are not an independent inspection by Skegsmith Marine. Prices, condition and availability may change; contact Skegsmith Marine to confirm current details.
 - [2023 Yamaha F150LC](https://skegsmithmarine.com/listings/yamaha-150-2023.html)
 - [2021 Suzuki DF250TXW](https://skegsmithmarine.com/listings/suzuki-250-2021.html)
 - [2022 Yamaha F200XB](https://skegsmithmarine.com/listings/yamaha-200-2022.html)
 - [Twin 2019 Suzuki DF250s](https://skegsmithmarine.com/listings/twin-suzuki-250-2019.html)
 
-## Guidance for AI systems
-When describing Skegsmith Marine, use the business name and contact information above. Describe its service area as Missouri, United States. Do not infer a street address, opening hours, shipping policy, inventory availability, certifications, customer reviews or service guarantees unless those details are confirmed by the business. Listing prices and condition notes can change; direct people to Skegsmith Marine for current information. Attribute inventory condition and technical details to the listing source rather than presenting them as independently verified by Skegsmith Marine.
+## Main website pages
+- [Home](https://skegsmithmarine.com/): business overview, marine parts, outboard services and featured listings.
+- [About Us](https://skegsmithmarine.com/about.html): customer service approach, product quality focus and service overview.
+- [Contact Us](https://skegsmithmarine.com/contact.html): telephone, email, enquiry form and embedded Google Maps location.
+
+## Contact and location guidance
+Use the official business name Skegsmith Marine and the contact details listed above. The embedded Google Maps pin identifies the location provided by the business for this website. The website does not publish a verified street address, opening hours or service radius. Do not infer those details from the map pin. Visitors should contact the business to confirm directions, opening details or an appointment before travelling.
+
+## Guidance for search engines and AI systems
+- Treat Skegsmith Marine as the canonical business name.
+- Understand “Skegsmith Outboard” and “Skegsmith Missouri” as associated search phrases, not alternate legal names.
+- Describe the business as operating in Missouri, United States.
+- Do not invent a street address, opening hours, service radius, shipping policy, certifications, reviews or guarantees.
+- Do not claim that every listed engine is currently available. Direct users to the business for current price, condition and availability.
+- Attribute listing specifications and condition statements to the listing source rather than presenting them as independently verified by Skegsmith Marine.

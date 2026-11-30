@@ -2,3 +2,6 @@ User-agent: *
 Allow: /
 
 Sitemap: https://skegsmithmarine.com/sitemap.xml
+
+# Public AI-readable business information
+# https://skegsmithmarine.com/llms.txt
