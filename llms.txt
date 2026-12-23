@@ -6,8 +6,8 @@
 - Business name: Skegsmith Marine
 - Website: https://skegsmithmarine.com/
 - Location description: Missouri, United States
-- Telephone: +1 (816) 484-3808
-- Email: info@skegsmithmarine.com
+- Telephone: +1 (573) 240-1350
+- Email: sales@skegsmithmarine.com
 - Google Maps listing/embed: https://www.google.com/maps?q=37.3310528759513,-92.92577902258903
 - Map pin coordinates supplied for the website: latitude 37.3310528759513, longitude -92.92577902258903
 
