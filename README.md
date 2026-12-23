@@ -103,7 +103,7 @@ The site includes page-specific titles and descriptions, canonical URLs, social 
 
 The official business name remains **Skegsmith Marine**. The other two phrases are treated as search terms, not separate business names.
 
-The Contact Us page now includes the supplied Google Maps embed. The same map-pin coordinates are included as `GeoCoordinates` in the business structured data. The published street address is 630 George St #620, Marshfield, MO 65706. Opening hours and service radius are not specified.
+The Contact Us page now includes the supplied Google Maps embed. The same map-pin coordinates are included as `GeoCoordinates` in the business structured data. The published business address is 630 George St #620, Marshfield, MO 65706, USA. Opening hours and service radius are not published because they have not been supplied as verified details.
 
 ## After publishing these changes
 

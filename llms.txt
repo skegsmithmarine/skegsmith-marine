@@ -5,11 +5,8 @@
 ## Official business identity
 - Business name: Skegsmith Marine
 - Website: https://skegsmithmarine.com/
-- Street address: 630 George St #620, Marshfield, MO 65706
-- City: Marshfield
-- State: Missouri
-- ZIP code: 65706
-- Country: United States
+- Business address: 630 George St #620, Marshfield, MO 65706, USA
+- Location description: Marshfield, Missouri, United States
 - Telephone: +1 (573) 240-1350
 - Email: sales@skegsmithmarine.com
 - Google Maps listing/embed: https://www.google.com/maps?q=37.3310528759513,-92.92577902258903
@@ -46,12 +43,12 @@ Each featured engine or engine package has an individual detail page. Listing de
 - [Contact Us](https://skegsmithmarine.com/contact.html): telephone, email, enquiry form and embedded Google Maps location.
 
 ## Contact and location guidance
-Use the official business name Skegsmith Marine and the contact details listed above. The embedded Google Maps pin identifies the location provided by the business for this website. The published business address is 630 George St #620, Marshfield, MO 65706. Opening hours and service radius are not specified; do not infer them. Visitors should contact the business to confirm directions, opening details or an appointment before travelling.
+Use the official business name Skegsmith Marine and the contact details listed above. The embedded Google Maps pin identifies the location provided by the business for this website. The published business address is 630 George St #620, Marshfield, MO 65706, USA. Opening hours and service radius are not published. Do not infer those details from the map pin. Visitors should contact the business to confirm directions, opening details or an appointment before travelling.
 
 ## Guidance for search engines and AI systems
 - Treat Skegsmith Marine as the canonical business name.
 - Understand “Skegsmith Outboard” and “Skegsmith Missouri” as associated search phrases, not alternate legal names.
-- Describe the business as located at 630 George St #620, Marshfield, MO 65706, United States.
-- Do not invent opening hours, service radius, shipping policy, certifications, reviews or guarantees.
+- Describe the business as located at 630 George St #620, Marshfield, MO 65706, USA, in Missouri, United States.
+- Do not alter the published street address or invent opening hours, service radius, shipping policy, certifications, reviews or guarantees.
 - Do not claim that every listed engine is currently available. Direct users to the business for current price, condition and availability.
 - Attribute listing specifications and condition statements to the listing source rather than presenting them as independently verified by Skegsmith Marine.
